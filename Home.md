@@ -19,3 +19,7 @@ setTimeout(wait, 4000);
 **jQuery on click events**
 
 $("body").on("click", ".answer", function(event){
+
+## Sources
+
+[http://www.macworld.com/article/1053499/home-tech/ipodtimeline.html](http://www.macworld.com/article/1053499/home-tech/ipodtimeline.html)
